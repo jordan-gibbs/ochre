@@ -17,5 +17,5 @@ pyyaml==6.0.3
 safetensors==0.8.0
 sentencepiece==0.2.2
 tokenizers==0.23.2
-transformers==5.18.0
+transformers==5.25.0
 triton-windows==3.7.1.post27
